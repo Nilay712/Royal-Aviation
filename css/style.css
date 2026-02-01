@@ -1,0 +1,2020 @@
+@import url("https://db.onlinewebfonts.com/c/6ab41932edfd01d7f189f798a4099c0a?family=Arlita");
+/* font-family: 'Arlita', sans-serif; */
+@import url("https://db.onlinewebfonts.com/c/a8e97dd8b35f601c1362b14d9aff9895?family=Tf+Grotesk");
+@import url("https://db.onlinewebfonts.com/c/2fcd723a1a012506da3928146b19364d?family=Clash+Display+Variable");
+
+@font-face {
+    font-family: "Clash Display Variable";
+    src: url("https://db.onlinewebfonts.com/t/2fcd723a1a012506da3928146b19364d.eot");
+    src: url("https://db.onlinewebfonts.com/t/2fcd723a1a012506da3928146b19364d.eot?#iefix")
+            format("embedded-opentype"),
+        url("https://db.onlinewebfonts.com/t/2fcd723a1a012506da3928146b19364d.woff2")
+            format("woff2"),
+        url("https://db.onlinewebfonts.com/t/2fcd723a1a012506da3928146b19364d.woff")
+            format("woff"),
+        url("https://db.onlinewebfonts.com/t/2fcd723a1a012506da3928146b19364d.ttf")
+            format("truetype"),
+        url("https://db.onlinewebfonts.com/t/2fcd723a1a012506da3928146b19364d.svg#Clash Display Variable")
+            format("svg");
+}
+
+@font-face {
+    font-family: "Clash Grotesk";
+    src: url(../fonts/ClashGrotesk-Variable.ttf);
+}
+
+@font-face {
+    font-family: "Arlita";
+    src: url(../fonts/Arlita.otf);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    overflow-x: hidden;
+
+    z-index: 1;
+}
+main {
+    background-image: url(../images/background-images-1.png);
+    position: relative;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    overflow: hidden;
+    background: rgba(0, 0, 0, 0.55);
+    backdrop-filter: brightness(20%);
+}
+
+header {
+    position: relative;
+    background: var(--secondary-color);
+}
+.container {
+    max-width: 1577px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+/* ---------------nav-bar-section--start------------------ */
+.nav-item {
+    padding-right: 60px;
+}
+
+.navbar-brand {
+    width: 113px;
+    height: 101px;
+}
+
+.nav-item:nth-child(5) {
+    padding-right: 0;
+}
+
+.nav-link {
+    font-size: 20px;
+    font-family: "Clash Display Variable";
+    text-transform: capitalize;
+    color: #ffffff;
+}
+
+.navbar-nav .nav-link.active,
+.navbar-nav .nav-link.show {
+    color: #ddca67;
+}
+
+.navbar-icon {
+    font-size: 25px;
+    color: #ffffff;
+}
+
+.offcanvas {
+    flex-direction: row;
+    align-items: center;
+}
+
+.navbar-icon-sm {
+    display: none;
+}
+
+.serach-icon {
+    font-size: 20px;
+    color: #ffffff;
+}
+
+.user-icon {
+    font-size: 20px;
+    color: #ffffff;
+}
+
+.navbar-icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.nav-link:focus,
+.nav-link:hover {
+    color: #ddca67;
+}
+
+.navbar {
+    background: #000000;
+}
+
+.nav-item a {
+    position: relative;
+}
+
+.nav-item a::before,
+.nav-item a::after {
+    content: "";
+    position: absolute;
+    width: 17px;
+    height: 18px;
+    border: 2px solid #d6b23a;
+    opacity: 0;
+    transition: all 0.3s ease;
+}
+
+.nav-item a::before {
+    top: 4px;
+    left: -9px;
+    border-right: none;
+    border-bottom: none;
+}
+
+.nav-item a::after {
+    bottom: 8px;
+    right: -2px;
+    border-left: none;
+    border-top: none;
+}
+
+.nav-item a:hover,
+.nav-item a.active {
+    color: #d6b23a;
+}
+
+.nav-item a:hover::before,
+.nav-item a:hover::after,
+.nav-item a.active::before,
+.nav-item a.active::after {
+    opacity: 1;
+    transform: translate(3px, 3px);
+}
+
+.navbar-toggler-icon {
+    width: 30px;
+    height: 2px;
+    background-color: #ddca67;
+    background-image: none !important;
+}
+
+.navbar-toggler {
+    position: relative;
+    z-index: 1099;
+    padding: 0;
+}
+
+.navbar-toggler {
+    border: none !important;
+    outline: none !important;
+}
+
+.navbar-toggler:focus {
+    box-shadow: none;
+}
+
+.navbar-toggler.active span,
+.navbar-toggler::after,
+.navbar-toggler::before {
+    transition: 0.5s linear;
+}
+
+.navbar-toggler.active span {
+    transform: rotate(45deg) translateX(-7px);
+}
+
+.navbar-toggler.active::before {
+    transform: rotate(-45deg) translateX(-5px);
+}
+
+.navbar-toggler.active::after {
+    display: none;
+}
+
+.navbar-toggler::after,
+.navbar-toggler::before {
+    content: "";
+    position: absolute;
+    width: 30px;
+    height: 2px;
+    background-color: #ddca67;
+}
+
+.navbar-toggler::after {
+    opacity: 1;
+    bottom: -1px;
+    left: 0;
+}
+
+.navbar-toggler::before {
+    top: 3px;
+    left: 0;
+}
+
+/* ---------------nav-bar-section-end------------------ */
+/* --------------------banner-bg-section-start--------------- */
+
+.banner-bg {
+    background: url("../images/Banner-images.png") center/cover no-repeat;
+    min-height: 100vh;
+    background-color: #000000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 205px;
+    padding-bottom: 405px;
+}
+
+.banner-text-heading h1 {
+    font-size: 80px;
+    font-family: "Arlita";
+    font-weight: 400;
+    font-style: normal;
+    max-width: 828px;
+    width: 100%;
+    color: #f2f2f2;
+    text-transform: capitalize;
+}
+
+.banner-para {
+    font-family: "Clash Grotesk";
+    font-weight: 400;
+    font-style: normal;
+    color: #ffffff;
+    max-width: 661px;
+    width: 100%;
+    font-size: 22px;
+    padding-bottom: 51px;
+}
+
+.banner-text-heading a {
+    text-decoration: none;
+    display: inline-block;
+}
+
+.banner-btn {
+    display: inline-block;
+    font-size: 24px;
+    background-color: #080806;
+    border: 2px solid#FFFFFF;
+    border-radius: 36px;
+    text-transform: capitalize;
+    padding: 21px 31px;
+    color: #ddca67;
+    font-family: "Arlita";
+    font-weight: 400;
+    font-style: normal;
+}
+.banner-btn:hover {
+    background-image: linear-gradient(#363603, #2e2e02),
+        linear-gradient(169deg, #38c0e2, #e9980c, #8cf1e0);
+    color: #ffffff;
+}
+
+.serach-icon {
+    font-size: 20px;
+    color: #ffffff;
+    margin-right: 44px;
+}
+
+/* --------------banner-bg-section-End---------------- */
+
+/* ---------------------hello-dream-section-start--------------------------- */
+.hello-dream-bg {
+    background-color: #0000008e;
+    padding-top: 101px;
+    padding-bottom: 149px;
+}
+
+.hello-dream-bg::before {
+    content: "";
+    display: block;
+    width: 100%;
+    height: 100%;
+    background-color: #000000;
+    background-blend-mode: multiply;
+    opacity: 0.9;
+    position: absolute;
+    left: 0;
+    top: 0;
+    z-index: -1;
+}
+
+.hello-dream-text-heading {
+    text-align: center;
+    margin-bottom: 34px;
+}
+
+.hello-dream-text-heading span {
+    font-size: 25px;
+    color: #ffffff;
+    text-transform: capitalize;
+    font-family: "Clash Grotesk";
+    color: #fff;
+    background: transparent;
+    border: 2px solid transparent;
+    border-radius: 8px;
+    padding: 14px 58px;
+    background-image: linear-gradient(#0a0a09, #0a0a09),
+        linear-gradient(169deg, #f1e28c, #090601, #f1e28c);
+    background-origin: border-box;
+    background-clip: padding-box, border-box;
+}
+
+.hello-dream-text h2 {
+    text-align: center;
+    font-size: 60px;
+    font-family: "Arlita";
+    font-style: normal;
+    font-weight: 400;
+    color: #f6f5f1;
+    text-transform: capitalize;
+    margin-bottom: 46px;
+}
+
+.hello-dream-text span {
+    font-size: 60px;
+    font-family: "Arlita";
+    font-style: normal;
+    font-weight: 400;
+    color: #ddca67;
+    text-transform: capitalize;
+}
+
+.hello-dream-video {
+    text-align: center;
+    position: relative;
+}
+
+.img-thumbnail {
+    padding: 25px;
+    background: transparent;
+    border: 2px solid transparent;
+    border-radius: 23px;
+    background-image: linear-gradient(#0a0a09, #0a0a09),
+        linear-gradient(0deg, #312f22, #f1e28c, #110e03);
+    background-clip: padding-box, border-box;
+}
+
+.play-button {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -40%);
+    background-color: rgba(255, 255, 255, 0.096);
+    backdrop-filter: blur(8px);
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid #ffffff;
+
+    font-size: 36px;
+    color: #f2f2f2;
+}
+/* swiper-start */
+
+.swiper {
+    width: 100%;
+    height: 100%;
+}
+
+.swiper-slide {
+    text-align: center;
+    font-size: 18px;
+    background: #444;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.swiper-slide img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+/* swiper-end */
+/* ----------------hello-dream-section-End----------------- */
+
+/* -------------------dream-come-true-section-Start------------------- */
+
+.dream-come-bg {
+    background-image: url(../images/Group\ 30.png), url(../images/Group\ 29.png);
+    background-repeat: no-repeat no-repeat;
+    background-position: left top 0px, right top 3px, 30px, 30px;
+    text-align: center;
+    background-size: 44%, 44%;
+    padding-bottom: 84px;
+    background-color: rgba(0, 0, 0, 0.404);
+    background-blend-mode: multiply;
+}
+.dream-come-sub-tittle {
+    text-align: center;
+}
+
+.dream-sub-come-tittle span {
+    font-size: 25px;
+    color: #ffffff;
+    text-transform: capitalize;
+    font-family: "Clash Grotesk";
+    color: #fff;
+    background: transparent;
+    border: 2px solid transparent;
+    border-radius: 8px;
+    padding: 14px 58px;
+    background-image: linear-gradient(#0a0a09, #0a0a09),
+        linear-gradient(169deg, #f1e28c, #090601, #f1e28c);
+    background-origin: border-box;
+    background-clip: padding-box, border-box;
+}
+
+.dream-come-para {
+    font-size: 22px;
+    font-family: "Clash Grotesk", sans-serif;
+    text-align: center;
+    max-width: 479px;
+    margin: 0 auto;
+    width: 100%;
+    color: #ffffff;
+    text-transform: capitalize;
+    margin-bottom: 91px;
+}
+
+.dream-come-text-heading {
+    margin-top: 46px;
+}
+
+.dream-come-text-heading h2 {
+    font-size: 60px;
+    font-family: "Arlita";
+    font-weight: 400;
+    font-style: normal;
+    color: #ffffff;
+    max-width: 897px;
+    width: 100%;
+    margin: 0 auto;
+}
+.dream-come-text-heading span {
+    color: #dbc761;
+}
+
+.dream-come-privatejet-images {
+    height: 484px;
+    position: relative;
+    background: transparent;
+    margin-bottom: 115px;
+    text-align: center;
+    border-radius: 26px;
+}
+.dream-come-privatejet-images img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 26px;
+}
+
+.dream-come-card-content {
+    position: absolute;
+    bottom: -60px;
+    left: 0;
+    right: 0;
+    background: #0a0a09;
+    padding: 35px 0 77px;
+    border: 1px solid rgba(219, 199, 97, 36%);
+    border-radius: 26px;
+    color: #ffffff;
+}
+
+.dream-come-card-content h3 {
+    font-family: "Arlita";
+    font-style: normal;
+    font-weight: 400;
+    text-transform: capitalize;
+    font-size: 30px;
+}
+.dream-come-card-content p {
+    font-family: "Clash Grotesk", sans-serif;
+    font-style: normal;
+    font-weight: 400;
+    text-transform: capitalize;
+    font-size: 22px;
+}
+
+.dream-come-card-content a {
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    border: solid rgba(219, 199, 97, 36%);
+    border-radius: 36px 36px 0 0;
+    -webkit-border-radius: 36px 36px 0 0;
+    -moz-border-radius: 36px 36px 0 0;
+    -ms-border-radius: 36px 36px 0 0;
+    -o-border-radius: 36px 36px 0 0;
+    padding: 5px;
+}
+.dream-come-card-content a span {
+    text-transform: uppercase;
+    color: #ffffff;
+    padding: 16px 26px;
+    border: 1px solid rgba(219, 199, 97, 36%);
+    border-radius: 50px;
+
+    -moz-border-radius: 50px;
+    -ms-border-radius: 50px;
+    -o-border-radius: 50px;
+    -webkit-border-radius: 50px;
+    font-family: "Arlita";
+    font-style: normal;
+    font-weight: 400;
+    box-shadow: 0 30px 0 #000000;
+    font-size: 21px;
+    background-color: #080806;
+}
+.dream-come-card-content a span:hover {
+    background-image: linear-gradient(#363603, #2e2e02),
+        linear-gradient(169deg, #38c0e2, #e9980c, #8cf1e0);
+    color: #ffffff;
+}
+.dram-come-icon {
+    margin-left: 11px;
+    color: #dbc761;
+}
+.dream-come-card-content a ::after,
+.dream-come-card-content a::before {
+    content: "";
+    position: absolute;
+    width: 36px;
+    height: 36px;
+    border: solid rgba(219, 199, 97, 36%);
+    border-width: 0 0 2px;
+}
+
+.dream-come-card-content a ::after {
+    bottom: -5px;
+    right: -36px;
+    border-radius: 0 0 0 22px;
+    pointer-events: none;
+    background: transparent;
+    box-shadow: -8px 16px 0px black;
+}
+.dream-come-card-content a::before {
+    bottom: -5px;
+    left: -36px;
+    border-radius: 0 0 26px 0;
+    pointer-events: none;
+    border: solid rgba(219, 199, 97, 36%);
+    border-width: 0 1px 1px 0;
+    box-shadow: 8px 17px 0px black;
+    -webkit-border-radius: 0 0 26px 0;
+    -moz-border-radius: 0 0 26px 0;
+    -ms-border-radius: 0 0 26px 0;
+    -o-border-radius: 0 0 26px 0;
+}
+
+.dream-come-card-button a {
+    text-decoration: none;
+    display: inline-block;
+}
+.dream-come-button {
+    text-transform: capitalize;
+    font-size: 24px;
+    color: #ffffff;
+    text-transform: capitalize;
+    font-family: "Clash Grotesk";
+
+    background: transparent;
+    border: 2px solid transparent;
+    border-radius: 40px;
+    padding: 21px 31px;
+    background-image: linear-gradient(#0a0a09, #0a0a09),
+        linear-gradient(169deg, #f1e28c, #090601, #f1e28c);
+    background-origin: border-box;
+    background-clip: padding-box, border-box;
+    margin-bottom: 135px;
+    margin-top: 84px;
+}
+.dream-come-button:hover {
+    background-image: linear-gradient(#363603, #2e2e02),
+        linear-gradient(169deg, #38c0e2, #e9980c, #8cf1e0);
+    color: #ffffff;
+}
+.dram-come-card-icon {
+    margin-left: 21px;
+    color: #d6b23a;
+}
+.dram-come-card-icon:hover {
+    color: #d6eeee;
+}
+
+/* ----------dream-come-true-section-END----------- */
+/* ----------------services-section-start--------------- */
+
+.services-start {
+    background-image: url(../images/Group\ 30.png), url(../images/Group\ 29.png);
+    background-repeat: no-repeat no-repeat;
+    background-position: left top 0px, right top 3px, 30px, 30px;
+    text-align: center;
+    background-size: 44%, 44%;
+
+    background-color: rgba(0, 0, 0, 0.404);
+    background-blend-mode: multiply;
+}
+
+.services-text-heading {
+    text-align: center;
+    margin-bottom: 43px;
+}
+
+.services-text-heading span {
+    font-size: 25px;
+    color: #ffffff;
+    text-transform: capitalize;
+    font-family: "Clash Grotesk";
+    color: #fff;
+    background: transparent;
+    border: 2px solid transparent;
+    border-radius: 14px;
+    padding: 14px 58px;
+    background-image: linear-gradient(#0a0a09, #0a0a09),
+        linear-gradient(169deg, #f1e28c, #090601, #f1e28c);
+    background-origin: border-box;
+    background-clip: padding-box, border-box;
+}
+
+.services-text-heading {
+    text-align: center;
+}
+
+.services-text-sub-heading {
+    text-align: center;
+}
+
+.services-text-sub-heading h2 {
+    text-transform: capitalize;
+    font-family: "Arlita";
+    font-weight: 400;
+    font-style: normal;
+    color: #ffffff;
+    font-size: 60px;
+}
+
+.services-text-sub-heading span {
+    text-transform: capitalize;
+    font-family: "Arlita";
+    font-weight: 400;
+    font-style: normal;
+    font-size: 60px;
+    color: #ddca67;
+}
+
+.services-text-sub-heading p {
+    max-width: 639px;
+    margin: 0 auto;
+    font-family: "Clash Grotesk";
+    text-align: center;
+    font-size: 22px;
+    font-weight: 400;
+    color: #ffffff;
+    margin-bottom: 74px;
+}
+
+.business-charter-bg {
+    background-color: #080806;
+    border: 1px solid #27220d;
+    border-radius: 70px;
+    position: relative;
+    padding: 112px 80px 115px 80px;
+    margin-bottom: 36px;
+    text-align: start;
+}
+
+.business-charter-bg::before {
+    content: "";
+    display: block;
+    width: 155px;
+    height: 0;
+    position: absolute;
+    top: 0;
+    left: 66px;
+    border-bottom: 7px solid #f1e28c;
+    box-shadow: 0 0 7px 0 #f1e28c;
+}
+
+.business-charter-images img {
+    border-radius: 20px;
+}
+
+.business-charter-text span {
+    color: #ffffff;
+    text-transform: capitalize;
+    font-family: "Clash Grotesk";
+    color: #fff;
+    background: transparent;
+    border: 2px solid transparent;
+    border-radius: 8px;
+    padding: 7px 42px;
+    background-image: linear-gradient(#0a0a09, #0a0a09),
+        linear-gradient(169deg, #f1e28c, #090601, #f1e28c);
+    background-origin: border-box;
+    background-clip: padding-box, border-box;
+    font-size: 18px;
+}
+
+.business-charter-sub-text {
+    margin-top: 44px;
+}
+
+.business-charter-sub-text h3 {
+    text-transform: capitalize;
+    font-family: "Arlita";
+    font-weight: 400;
+    font-style: normal;
+    font-size: 50px;
+    color: #ddca67;
+}
+
+.business-charter-sub-text span {
+    text-transform: capitalize;
+    font-family: "Arlita";
+    font-weight: 400;
+    font-style: normal;
+    font-size: 50px;
+    color: #ffffff;
+}
+
+.business-charter-sub-text p {
+    text-transform: capitalize;
+    font-family: "Clash Grotesk";
+    font-weight: 400;
+    font-style: normal;
+    font-size: 25px;
+    color: #ffffff;
+    text-align: start;
+    max-width: 540px;
+    width: 100%;
+    margin-bottom: 54px;
+}
+
+.speacial-offer-sub-tittle h2 {
+    font-size: 42px;
+    max-width: 918px;
+    text-transform: capitalize;
+    font-family: "Arlita";
+    font-weight: 400;
+    font-style: normal;
+    color: #ffffff;
+    width: 100%;
+}
+
+.business-charter-button a {
+    text-decoration: none;
+    display: inline-block;
+}
+
+.charter-button {
+    color: #ffffff;
+    text-transform: capitalize;
+    font-family: "Arlita";
+
+    background: transparent;
+    border: 2px solid transparent;
+    border-radius: 33px;
+    padding: 16px 26px 16px 20px;
+    background-image: linear-gradient(#0a0a09, #0a0a09),
+        linear-gradient(169deg, #f1e28c, #090601, #f1e28c);
+    background-origin: border-box;
+    background-clip: padding-box, border-box;
+    font-size: 22px;
+}
+.charter-button:hover {
+    background-image: linear-gradient(#363603, #2e2e02),
+        linear-gradient(169deg, #38c0e2, #e9980c, #8cf1e0);
+    color: #ffffff;
+}
+.charset-icon {
+    color: #dbc761;
+    margin-left: 11px;
+}
+
+.air-ambulance-bg {
+    background-color: #080806;
+    border: 1px solid #27220d;
+    border-radius: 70px;
+    position: relative;
+    padding: 112px 80px 115px 80px;
+    margin-bottom: 36px;
+    text-align: start;
+}
+
+.air-ambulance-bg::before {
+    content: "";
+    display: block;
+    width: 155px;
+    height: 0;
+    position: absolute;
+    top: 0;
+    left: 66px;
+    border-bottom: 7px solid #f1e28c;
+    box-shadow: 0 0 7px 0 #f1e28c;
+}
+.air-ambulance-text span {
+    color: #ffffff;
+    text-transform: capitalize;
+    font-family: "Clash Grotesk";
+  
+    background: transparent;
+    border: 2px solid transparent;
+    border-radius: 8px;
+    padding: 7px 42px;
+    background-image: linear-gradient(#0a0a09, #0a0a09),
+        linear-gradient(169deg, #f1e28c, #090601, #f1e28c);
+    background-origin: border-box;
+    background-clip: padding-box, border-box;
+    font-size: 18px;
+}
+.air-ambulance-sub-text h4 {
+    text-transform: capitalize;
+    font-family: "Arlita";
+    font-weight: 400;
+    font-style: normal;
+    font-size: 50px;
+    color: #ffffff;
+    margin-top: 44px;
+}
+.air-ambulance-sub-text span {
+    text-transform: capitalize;
+    font-family: "Arlita";
+    font-weight: 400;
+    font-style: normal;
+    font-size: 50px;
+    color: #ddca67;
+    margin-top: 44px;
+}
+.air-ambulance-sub-text p {
+    text-transform: capitalize;
+    font-family: "Clash Grotesk";
+    font-weight: 400;
+    font-style: normal;
+    font-size: 25px;
+    color: #ffffff;
+    text-align: start;
+    max-width: 548px;
+    margin-bottom: 54px;
+}
+.air-ambulance-images img {
+    width: 100%;
+    height: 100%;
+    border-radius: 20px;
+}
+.air-ambulance-button a {
+    text-decoration: none;
+    display: inline-block;
+}
+.ambulance-button {
+    color: #ffffff;
+    text-transform: capitalize;
+    font-family: "Arlita";
+  
+    background: transparent;
+    border: 2px solid transparent;
+    border-radius: 33px;
+    padding: 16px 26px 16px 20px;
+    background-image: linear-gradient(#0a0a09, #0a0a09),
+        linear-gradient(169deg, #f1e28c, #090601, #f1e28c);
+    background-origin: border-box;
+    background-clip: padding-box, border-box;
+    font-size: 22px;
+}
+.ambulance-button:hover {
+    background-image: linear-gradient(#363603, #2e2e02),
+        linear-gradient(169deg, #38c0e2, #e9980c, #8cf1e0);
+    color: #ffffff;
+}
+.digital-vaction-bg {
+    background-color: #080806;
+    border: 1px solid #27220d;
+    border-radius: 70px;
+    position: relative;
+    padding: 112px 80px 115px 80px;
+    margin-bottom: 125px;
+    text-align: start;
+}
+.digital-vaction-bg::before {
+    content: "";
+    display: block;
+    width: 155px;
+    height: 0;
+    position: absolute;
+    top: 0;
+    left: 66px;
+    border-bottom: 7px solid #f1e28c;
+    box-shadow: 0 0 7px 0 #f1e28c;
+}
+.digital-vaction-text-heading span {
+    color: #ffffff;
+    text-transform: capitalize;
+    font-family: "Clash Grotesk";
+    background: transparent;
+    border: 2px solid transparent;
+    border-radius: 8px;
+    padding: 7px 42px;
+    background-image: linear-gradient(#0a0a09, #0a0a09),
+        linear-gradient(169deg, #f1e28c, #090601, #f1e28c);
+    background-origin: border-box;
+    background-clip: padding-box, border-box;
+    font-size: 18px;
+}
+.digital-vaction-text-sub-heading h5 {
+    text-transform: capitalize;
+    font-family: "Arlita";
+    font-weight: 400;
+    font-style: normal;
+    font-size: 50px;
+
+    color: #ddca67;
+    margin-top: 44px;
+}
+.digital-vaction-text-sub-heading span {
+    text-transform: capitalize;
+    font-family: "Arlita";
+    font-weight: 400;
+    font-style: normal;
+    font-size: 50px;
+    color: #ffffff;
+    margin-top: 44px;
+}
+.digital-vaction-text-sub-heading p {
+    text-transform: capitalize;
+    font-family: "Clash Grotesk";
+    font-weight: 400;
+    font-style: normal;
+    font-size: 25px;
+    color: #ffffff;
+    text-align: start;
+    max-width: 548px;
+    margin-bottom: 54px;
+}
+.digital-vaction-button a {
+    text-decoration: none;
+    display: inline-block;
+}
+.vacation-button {
+    color: #ffffff;
+    text-transform: capitalize;
+    font-family: "Arlita";
+
+    background: transparent;
+    border: 2px solid transparent;
+    border-radius: 33px;
+    padding: 16px 26px 16px 20px;
+    background-image: linear-gradient(#0a0a09, #0a0a09),
+        linear-gradient(169deg, #f1e28c, #090601, #f1e28c);
+    background-origin: border-box;
+    background-clip: padding-box, border-box;
+    font-size: 22px;
+}
+.vacation-button:hover {
+    background-image: linear-gradient(#363603, #2e2e02),
+        linear-gradient(169deg, #38c0e2, #e9980c, #8cf1e0);
+    color: #ffffff;
+}
+.digital-vaction-imges img {
+    width: 100%;
+    height: 100%;
+    border-radius: 20px;
+}
+
+/* These parent containers MUST NOT block sticky */
+
+/* spacing for each block */
+.services-wrap > .business-charter-bg,
+.air-ambulance-bg,
+.digital-vaction-bg:nth-child(1) {
+    z-index: 1;
+}
+/* -------------------services-section-End----------------- */
+
+/* ----------------sepecial-offer-section-start--------------- */
+.sepecial-offer-section {
+    background-image: url(../images/Group\ 30.png), url(../images/Group\ 29.png);
+    background-repeat: no-repeat no-repeat;
+    background-position: left top 18px, right top 18px, 30px, 30px;
+    text-align: center;
+    background-size: 44%, 44%;
+
+    background-color: rgba(0, 0, 0, 0.404);
+    background-blend-mode: multiply;
+}
+
+.speacial-offer-sub-heading {
+    display: inline-block;
+    font-size: 25px;
+    color: #ffffff;
+    text-transform: capitalize;
+    font-family: "Clash Grotesk";
+    background: transparent;
+    border: 2px solid transparent;
+    border-radius: 16px;
+    padding: 14px 58px;
+    background-image: linear-gradient(#0a0a09, #0a0a09),
+        linear-gradient(169deg, #f1e28c, #090601, #f1e28c);
+    background-origin: border-box;
+    background-clip: padding-box, border-box;
+    margin-bottom: 29px;
+}
+
+.speacial-offer-sub-tittle h2 {
+    font-size: 60px;
+    max-width: 925px;
+    text-transform: capitalize;
+    font-family: "Arlita";
+    font-weight: 400;
+    font-style: normal;
+    color: #ffffff;
+}
+.speacial-offer-sub-tittle span {
+    color: #ddca67;
+    font-family: "Arlita";
+    font-weight: 400;
+    font-style: normal;
+    margin-bottom: 34px;
+}
+.table-responsive {
+    overflow: auto;
+}
+.jet-schedule-table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0 15px;
+    background-color: transparent;
+    margin-bottom: 0;
+    margin: 0 auto;
+    font-family: "Clash Grotesk";
+}
+.jet-schedule-table thead th {
+    color: #f2f2f2;
+    text-decoration: underline;
+    text-decoration-color: #d6b23a;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 10px;
+    font-weight: 500;
+    text-transform: capitalize;
+    letter-spacing: 0.5px;
+    font-size: 12px;
+    padding-bottom: 0.8px;
+    border-bottom: none;
+    vertical-align: bottom;
+}
+.jet-schedule-table td {
+    padding: 20px 24px;
+    vertical-align: middle;
+    font-size: 14px;
+    font-weight: 400;
+    white-space: nowrap;
+}
+.jet-schedule-table tbody tr {
+    box-shadow: 0 0 10px rgba(255, 199, 0, 0.1);
+    color: #ffffff;
+
+    margin-bottom: 5px;
+}
+.table-button {
+    color: #ffffff;
+    text-transform: capitalize;
+    font-family: "Arlita";
+    background: transparent;
+    border: 2px solid transparent;
+    border-radius: 50px;
+    padding: 10px 26px;
+    background-image: linear-gradient(#0a0a09, #0a0a09),
+        linear-gradient(169deg, #f1e28c, #090601, #f1e28c);
+    background-origin: border-box;
+    background-clip: padding-box, border-box;
+    cursor: pointer;
+}
+.table-button:hover {
+    background-image: linear-gradient(#363603, #2e2e02),
+        linear-gradient(169deg, #38c0e2, #e9980c, #8cf1e0);
+    color: #ffffff;
+}
+.jet-schedule-table tbody tr {
+    box-shadow: 0 0 10px rgba(255, 206, 27, 0.1);
+    color: #f2f2f2;
+    border: 5px solid #d6b23a;
+}
+.jet-schedule-table tbody tr:hover {
+    border-color: #d6b23a;
+    box-shadow: 0 0 15px #dbc761;
+}
+
+.table-icon {
+    color: #ffffff;
+    margin-left: 12px;
+}
+
+/* ------------sepecial-offer-section-End----- */
+/* ------------------our-team-section-start------------- */
+.our-team-section-bg {
+
+   background-image: url(../images/Group\ 30.png), url(../images/Group\ 29.png);
+    background-repeat: no-repeat no-repeat;
+    background-position: left top 18px, right top 18px, 30px, 30px;
+    text-align: center;
+    background-size: 44%, 44%;
+
+    background-color: rgba(0, 0, 0, 0.404);
+    background-blend-mode: multiply;
+    margin-top: 148px;
+    margin-bottom: 135px;
+}
+.our-team-tittle{
+    margin-bottom: 23px;
+}
+.our-team-tittle  span{
+    display: inline-block;
+      font-size: 25px;
+    color: #ffffff;
+    text-transform: capitalize;
+    font-family: "Clash Grotesk";
+    color: #fff;
+    background: transparent;
+    border: 2px solid transparent;
+    border-radius: 14px;
+    padding: 14px 58px;
+    background-image: linear-gradient(#0a0a09, #0a0a09),
+        linear-gradient(169deg, #f1e28c, #090601, #f1e28c);
+    background-origin: border-box;
+    background-clip: padding-box, border-box;
+} 
+.our-team-sub-tittle{
+    max-width: 715px;
+    width: 100%;
+    margin: 0  auto;
+    text-transform: capitalize;
+}
+.our-team-sub-tittle h2{
+     font-family: "Arlita";
+    font-weight: 400;
+    font-style: normal;
+    font-size: 60px;
+    color: #F6F5F1;
+}
+.our-team-sub-tittle span{
+    color: #DDCA67;
+    
+}
+ .swiper {
+      width: 100%;
+      height: 100%;
+    }
+
+    .swiper-slide {
+      text-align: center;
+      font-size: 18px;
+      background: #000000;
+        padding: 0 41px 0 41px;
+
+      
+      border-radius: 0 0px 40px 40px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    .swiper-slide::before{
+        content: "";
+        display: block;
+        width: 100%;
+        height: 100%;
+        position: absolute;
+        border:  solid yellow;
+        border-width:  0 2px 2px 2px;
+         
+      border-radius: 0 0px 40px 40px;
+
+    }
+
+
+    .swiper-slide img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 50%;
+    }
+  .our-team-images{
+    background-color: #000000 ;
+   
+    position: relative;
+    
+  }
+ 
+  .our-text{
+    max-width: 270px;
+    width: 100%;
+    color: aliceblue;
+    text-align: center;
+    margin: 0 auto;
+         font-family: "Arlita";
+    font-weight: 400;
+    font-style: normal;
+    text-transform: capitalize;
+  }
+  .our-text h3{
+    font-size: 22px;
+    padding-top: 20px;
+  }
+  .our-text h4{
+    font-size: 22px;
+   
+  }
+  .our-team-images::before{
+   content: "";
+   display: block;
+   width: 100%;
+   height: 100%;
+   position: absolute;
+   border:solid yellow;
+   border-width: 0px 0px 2px 0px;
+   border-radius: 50%;
+   padding:0 41px 0 41px;
+ 
+  }
+  .our-team-button{
+    padding-top: 87px;
+  }
+  .our-team-button a{
+    text-decoration: none;
+    display: inline-block;
+  }
+  .our-team--button-2{
+      display: inline-block;
+      font-size: 24px;
+    color: #ffffff;
+    text-transform: capitalize;
+      font-family: "Arlita";
+    font-weight: 400;
+    font-style: normal;
+    color: #fff;
+    background: transparent;
+    border: 2px solid transparent;
+    border-radius: 50px;
+    padding: 14px 58px;
+    background-image: linear-gradient(#0a0a09, #0a0a09),
+        linear-gradient(169deg, #f1e28c, #090601, #f1e28c);
+    background-origin: border-box;
+    background-clip: padding-box, border-box;
+  }
+  .team-icon{
+    color: #DBC761C9;
+  }
+  .our-team--button-2:hover{
+        background-image: linear-gradient(#363603, #2e2e02), linear-gradient(169deg, #38c0e2, #e9980c, #8cf1e0);
+    color: #ffffff;
+  }
+
+
+
+
+
+
+
+
+
+/* ---------------our-team-section-End---------------- */
+/* ---------------predestined-section-start----------- */
+.predestined-bg-section{
+    padding-bottom: 203px;
+    padding-top: 135px;
+}
+.predestined-bg{
+    background-color: #080806;
+    padding: 56px 57px;
+    box-shadow: 0px 0px 20px 0px #F1E28C;
+    border-radius: 20px;
+ 
+}
+.predestined-bg-2{
+ 
+    background: transparent;
+    border: 2px solid transparent;
+    border-radius: 14px;
+   
+    background-image: linear-gradient(#0a0a09, #0a0a09), linear-gradient(179deg, #f1e28c, #0A0702, #0A0702);
+    background-origin: border-box;
+    background-clip: padding-box, border-box;
+    position: relative;
+
+   
+}
+.predestined-tittle span{
+      display: inline-block;
+      font-size: 25px;
+      color: #ffffff;
+      text-transform: capitalize;
+      font-family: "Clash Grotesk";
+      background: transparent;
+      border: 2px solid transparent;
+      border-radius: 16px;
+      padding: 14px 58px;
+      background-image: linear-gradient(#0a0a09, #0a0a09), linear-gradient(169deg, #f1e28c, #090601, #f1e28c);
+      background-origin: border-box;
+      background-clip: padding-box, border-box;
+      position: absolute;
+      left: 50%;
+      top: 0;
+      transform: translate(-50%, -50%)   ;
+      -webkit-transform: translate(-50%, -50%)   ;
+      -moz-transform: translate(-50%, -50%)   ;
+      -ms-transform: translate(-50%, -50%)   ;
+      -o-transform: translate(-50%, -50%)   ;
+}
+.predestined-imges{
+    max-width: 678px;
+    width: 100%;
+}
+.predestined-imges img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.predestined-sec{
+    padding-top: 173px;
+   
+}
+.predestined-card-tittle{
+   margin-bottom: 57px;
+}
+.predestined-card-tittle span{
+  font-size: 25px;
+      color: #ffffff;
+      text-transform: capitalize;
+      font-family: "Clash Grotesk";
+      background: transparent;
+      border: 2px solid transparent;
+      border-radius: 16px;
+      padding: 10px 12px;
+      background-image: linear-gradient(#0a0a09, #0a0a09), linear-gradient(169deg, #f1e28c, #090601, #f1e28c);
+      background-origin: border-box;
+      background-clip: padding-box, border-box;
+     
+}
+.predestined-card-sub-tittle{
+    
+      font-family: "Arlita";
+}
+.predestined-card-sub-tittle h2{
+    font-size: 60px;
+    font-weight: 400;
+    color: #FFFFFF;
+    margin-bottom: 40px;
+
+}
+.predestined-card-sub-tittle span{
+  color: #DDCA67;
+}
+.predestined-card-sec{
+    padding-right: 68px;
+}
+.predestined-card-bg-1{
+    background-color: #0F0F0C;
+    border: 2px solid #F1E28C;
+    margin-bottom: 29px;
+    padding: 25px 24px 24px;
+    display: flex;
+    align-items: center;
+     border-radius: 10px;
+     position: relative;
+}
+.predestined-card-bg-1::before {
+    content: "";
+    display: block;
+    width: 50px;
+    height: 50px;
+    position: absolute;
+    background: #f1e28c;
+    filter: blur(20px);
+    -webkit-filter: blur(20px);
+    left: 90%;
+    bottom: 59%;
+    transform: translate(84%, -85%);
+    -webkit-transform: translate(84%, -85%);
+    -moz-transform: translate(84%, -85%);
+    -ms-transform: translate(84%, -85%);
+    -o-transform: translate(84%, -85%);
+}
+.predestined-card-bg-1::after{
+    content: "";
+    display: block;
+    width: 50px;
+    height: 50px;
+    background: url(../images/star.png);
+    position: absolute;
+    left: 97%;
+    top: -20%;
+    z-index: 3;
+}
+
+.predestined-card-bg-2{
+     background-color: #0F0F0C;
+    border: 2px solid #F1E28C;
+    margin-bottom: 29px;
+    padding: 25px 24px 24px;
+    display: flex;
+    align-items: center;
+     border-radius: 10px;
+     position: relative;
+  
+}
+.predestined-card-bg-2::before{
+    content: "";
+    display: block;
+    width: 50px;
+    height: 50px;
+    position: absolute;
+    background: #f1e28c;
+    filter: blur(20px);
+    -webkit-filter: blur(20px);
+    left: 90%;
+    bottom: 59%;
+    transform: translate(84%, -85%);
+    -webkit-transform: translate(84%, -85%);
+    -moz-transform: translate(84%, -85%);
+    -ms-transform: translate(84%, -85%);
+    -o-transform: translate(84%, -85%);
+}
+.predestined-card-bg-2::after{
+      content: "";
+    display: block;
+    width: 50px;
+    height: 50px;
+    background: url(../images/star.png);
+    position: absolute;
+    left: 97%;
+    top: -20%;
+    z-index: 3;
+}
+.predestined-card-iamges img{
+    padding-right: 20px;
+    border-radius: 20px ;
+   
+}
+.predestined-card-name{
+     font-family: "Clash Grotesk";
+     font-style: normal;
+     text-transform: capitalize;
+     color: #F6F5F1;
+}
+.predestined-card-name h3{
+   font-size: 20px;
+   font-weight: 500;
+}
+.predestined-para{
+    font-size: 18px;
+    font-weight: 400;
+    max-width: 436px;
+    width: 97%;
+}
+
+.testimonial-sec{
+    padding: 79px 52px 0 52px;
+}
+.testimonial-card-bg{
+    background-color: #27220D;
+    padding: 18px 20px 18px 20px;
+    margin-bottom: 12px;
+    border-radius: 15px;
+  
+}
+.testimonial-card-bg-2{
+    background-color: #080806;
+    padding: 34px 43px;
+    border-radius: 50px;
+    position: relative;
+  
+ 
+}
+.testimonial-card-bg-2::before{
+  content: "";
+  display: block;
+  width: 80px;
+  height: 4px;
+  position: absolute;
+  left: 0;
+  top: 0;
+  transform: translate(61px, 0px);
+  background-color: #d6b23a;
+  box-shadow:  0 0 9px 0 #f8dd55bd;
+  -webkit-transform: translate(61px, 0px);
+  -moz-transform: translate(61px, 0px);
+  -ms-transform: translate(61px, 0px);
+  -o-transform: translate(61px, 0px);
+}
+.testimonial-card-bg:nth-last-child(4){
+    margin-bottom: 0;
+}
+.testimonail-card-text-para {
+   font-family: "Clash Grotesk";
+     font-style: normal;
+     text-transform: capitalize;
+     color: #F6F5F1;
+     
+}
+.testimonail-card-text-para p{
+    font-size: 18px;
+    font-weight: 400;
+    max-width: 519px;
+    width: 100%;
+    margin-bottom: 16px;
+}
+.testimonial-card-sec{
+    display: flex;
+    align-items: center;
+}
+.testimonail-card-name-images{
+    padding-right: 9px;
+
+}
+.testimonail-card-name-text{
+    text-transform: capitalize;
+       font-family: "Clash Grotesk";
+     font-style: normal;
+     text-transform: capitalize;
+     color: #F6F5F1;
+}
+.testimonail-card-name-text h5{
+    font-size: 18px;
+    font-weight: 400;
+}
+.testimonail-card-name-text h6{
+    font-size: 14px;
+    font-weight: 400;
+}
+.testimonial-card-button{
+    margin-top: 70px;
+}
+
+.testimonial-card-button a{
+ 
+    text-decoration: none;
+    display: inline-block;
+     
+}
+.card-button{
+      display: inline-block;
+      font-size: 20px;
+      text-transform: capitalize;
+      font-family: "Arlita";
+      font-weight: 400;
+      font-style: normal;
+      font-size: 24px;
+      background: transparent;
+      border: 2px solid transparent;
+      border-radius: 50px;
+      padding: 21px 35px ;
+      background-image: linear-gradient(#0a0a09, #0a0a09), linear-gradient(159deg, #f1e28c, #090601, #f1e28c);
+      background-origin: border-box;
+      background-clip: padding-box, border-box;
+      color: #FFFFFF;
+      -webkit-border-radius: 50px;
+      -moz-border-radius: 50px;
+      -ms-border-radius: 50px;
+      -o-border-radius: 50px;
+}
+.testimonial-card-button a:hover{
+    background-image: linear-gradient(#363603, #2e2e02), linear-gradient(169deg, #38c0e2, #e9980c, #8cf1e0);
+    color: #ffffff;
+}
+
+.card-icon{
+    color: #DBC761;
+    padding-left: 21px;
+    padding-right: 35px;
+  
+ 
+}
+.card-icon:hover{
+    color: #ffffff;
+}
+
+
+/* _________predestined-section-End_______ */
+.nothing-ventured-bg{
+    padding-bottom: 328px;
+}
+.nothing-ventured-tittle span{
+      font-size: 18px;
+      color: #ffffff;
+      text-transform: capitalize;
+      font-family: "Clash Grotesk";
+      background: transparent;
+      border: 2px solid transparent;
+      border-radius: 16px;
+      padding: 7px 42px;
+      background-image: linear-gradient(#0a0a09, #0a0a09), linear-gradient(169deg, #f1e28c, #090601, #f1e28c);
+      background-origin: border-box;
+      background-clip: padding-box, border-box;
+      -webkit-border-radius: 16px;
+      -moz-border-radius: 16px;
+      -ms-border-radius: 16px;
+      -o-border-radius: 16px;
+}
+.nothing-ventured-sub-tittle p{
+max-width: 527px;
+width: 100%;
+ font-family: "Clash Grotesk";
+     font-style: normal;
+     font-weight: 400;
+     font-size: 30px;
+     color: #FFFFFF;
+     margin-bottom: 67px;
+}
+.nothing-ventured-sub-tittle h2{
+     font-family: "Clash Grotesk";
+     font-style: normal;
+     font-weight: 500;
+  font-size: 200px;
+      color: #DDCA67;
+}
+.nothing-ventured-sub-tittle span{
+    font-size: 60px;
+       font-family: "Arlita";
+      font-weight: 400;
+      font-style: normal;
+      text-transform: capitalize;
+          color: #DDCA67;
+      
+}
+
+.form-text h3{
+    max-width: 435px;
+    width: 100%;
+    color: #FFFFFF;
+       font-family: "Arlita";
+      font-weight: 400;
+      font-style: normal;
+      margin: 0 auto;
+      font-size: 40px;
+    padding-bottom: 37px;
+     
+}
+.form-text span{
+    color: #DDCA67;
+}
+#form-name{
+    text-transform: capitalize;
+    font-size: 20px;
+    padding-bottom: 14px;
+    font-family: "Clash Grotesk";
+     font-style: normal;
+     font-weight: 500;
+     color: #FFFFFF;
+     display: block;
+}
+
+
+input:focus{
+    background-color: rgb(172, 172, 172);
+      color: #000000;
+     border: 2px  solid #e9980c;
+    
+}
+.form-control{
+   padding:22px 19px ;
+   background-color: #000000;
+   outline: none;
+   border: none;
+
+   color: #ffffff;
+   text-transform: capitalize;
+   border: 2px  solid #DDCA67;
+   font-size: 16px;
+   border-radius:16px;
+   margin-bottom: 31px;
+}
+.form-control::placeholder {
+    color: #ffffff;
+    
+}
+.form-background{
+    background-color: #080806;
+    padding: 44px 44px 65px 44px;
+    box-shadow: 0px 0px 20px 0px #2e2e02;
+    border-radius: 50px;
+  
+}
+#form-email{
+   text-transform: capitalize;
+    font-size: 20px;
+    padding-bottom: 14px;
+    font-family: "Clash Grotesk";
+     font-style: normal;
+     font-weight: 500;
+     color: #FFFFFF;
+     display: block;  
+}
+#form-number{
+      text-transform: capitalize;
+    font-size: 20px;
+    padding-bottom: 14px;
+    font-family: "Clash Grotesk";
+     font-style: normal;
+     font-weight: 500;
+     color: #FFFFFF;
+     display: block; 
+}
+.button-sec{
+    display: flex;
+    justify-content: center;
+}
+.form-button{
+    background-color:none;
+}
+.form-button-2{
+      display: inline-block;
+      background: transparent;
+      border: 2px solid transparent;
+      border-radius: 50px;
+      padding: 21px 31px;
+      background-image: linear-gradient(#0a0a09, #0a0a09), linear-gradient(169deg, #f1e28c, #090601, #f1e28c);
+      background-origin: border-box;
+      background-clip: padding-box, border-box;
+      font-family: "Arlita";
+      font-weight: 400;
+      font-style: normal;
+      font-size: 24px;
+      color: #FFFFFF;
+      -webkit-border-radius: 50px;
+      -moz-border-radius: 50px;
+      -ms-border-radius: 50px;
+      -o-border-radius: 50px;
+}
+.form-button-2:hover{
+    background-image: linear-gradient(#363603, #2e2e02), linear-gradient(169deg, #38c0e2, #e9980c, #8cf1e0);
+    color: #ffffff;
+}
+.form-button a :hover{
+    color: #d6eeee;
+}
+.form-button, a{
+    text-decoration: none;
+    display: inline-block;
+}
+.form-icon{
+    color: #DBC761;
+}
+
+/* Attribute Selectors */
+
+
+
+/* footer--section-start */
+.footer-bg {
+    background-color: #080806;
+    padding: 68px 0 68px;
+}
+.footer-logo {
+    width: 169px;
+    margin-bottom: 39px;
+}
+.footer-para p {
+    font-size: 20px;
+    text-transform: capitalize;
+    color: #ffffff;
+    font-family: "Clash Grotesk";
+    font-weight: 200;
+    font-style: normal;
+    max-width: 468px;
+    width: 90%;
+    margin-bottom: 73px;
+    text-align: start;
+}
+.footer-phone-number-text a {
+    text-decoration: none;
+    color: #ffffff;
+    font-family: "Clash Grotesk";
+    font-weight: 200;
+    font-style: normal;
+    margin-bottom: 88px;
+}
+.call-icon {
+    color: #f1e28c;
+    margin-right: 8px;
+}
+
+.footer-menu {
+    margin-top: 48px;
+}
+
+.footer-menu {
+    padding: 0;
+    margin: 0;
+}
+.footer-menu li {
+    list-style: none;
+    display: block;
+}
+.footer-menu li a {
+    text-decoration: none;
+    display: block;
+    font-size: 20px;
+    font-family: "Clash Grotesk";
+    font-weight: 400;
+    font-style: normal;
+    color: #ffffff;
+    padding-bottom: 20px;
+}
+.footer-menu li a:hover{
+    color: #dbc761;
+}
+.footer-menu-text h2 {
+    font-size: 20px;
+    font-family: "Clash Grotesk";
+    font-weight: 400;
+    font-style: normal;
+
+    color: #ffffff;
+    padding-bottom: 23px;
+}
+.email-1 {
+    width: 324px;
+    height: 61px;
+    outline: none;
+    border: none;
+    background-color: #090906;
+    padding-top: 6px;
+    padding-bottom: 6px;
+    padding-left: 31px;
+    padding-right: 0px;
+    border: 1px solid #dbc761;
+    border-radius: 20px;
+    color: #d6eeee;
+    margin-bottom: 104px;
+}
+::placeholder {
+    color: #ffffff;
+    font-family: "Clash Grotesk";
+    font-weight: 400;
+    font-style: normal;
+    font-size: 16px;
+}
+.form-bg {
+    position: relative;
+}
+.submit-button {
+    position: absolute;
+    top: 0;
+    left: 0;
+    transform: translate(129%, 11%);
+    width: 141px;
+    height: 49px;
+    background-color: #ddca67;
+    outline: none;
+    border: none;
+    border-radius: 16px;
+    font-family: "Clash Grotesk";
+    font-weight: 400;
+    font-style: normal;
+    font-size: 25px;
+    padding: 9px 13px;
+    text-align: center;
+    -webkit-transform: translate(129%, 11%);
+    -moz-transform: translate(129%, 11%);
+    -ms-transform: translate(129%, 11%);
+    -o-transform: translate(129%, 11%);
+}
+
+.footer-icon-part {
+    display: flex;
+    justify-content: end;
+    align-items: center;
+}
+.footer-icon-part li {
+    list-style: none;
+    padding-right: 10px;
+    display: inline-block;
+}
+
+.icon{
+    background-color: #000000;
+    border: 2px solid #d6b23a;
+    width:50px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 26px;
+    border-radius: 50%;
+    color:#ddca67;
+}
+.icon:hover{
+background-color: #615202;
+color: #d6eeee;
+
+}
+.icon-2 {
+    background-color: #000000;
+    border: 2px solid #d6b23a;
+   
+    border-radius: 50%;
+    padding: 10px 4px 10px 7px;
+}
+.icon-2:hover{
+ background-color: #584403;
+ color: #8cf1e0;
+}
+
+.insta-icon {
+    font-size: 26px;
+    color: #d6b23a;
+}
+.face-icon {
+    font-size: 26px;
+    color: #d6b23a;
+}
+.footer-addresspart {
+    display: flex;
+    justify-content: end;
+    align-items: center;
+}
+.footer-address li {
+    list-style: none;
+    display: inline-block;
+}
+
+.footer-address li a {
+    text-decoration: none;
+    display: inline-block;
+    font-size: 23px;
+    font-family: "Clash Grotesk";
+    font-weight: 400;
+    font-style: normal;
+    color: #f6f5f1;
+
+    padding-right: 10px;
+}
+
+.footer-address ul li:nth-child(4) {
+    padding-right: 0;
+}
+.footer-end-boder {
+    border-bottom: 1px solid #f1e28c;
+    margin-bottom: 30px;
+}
+.footer-end-text a {
+    font-family: "Clash Grotesk";
+    font-weight: 400;
+    font-style: normal;
+    color: #ffffff;
+    font-size: 20px;
+    text-decoration: none;
+    display: inline-block;
+    text-transform: capitalize;
+}
+.footer-end-text p {
+    font-family: "Clash Grotesk";
+    font-weight: 400;
+    font-style: normal;
+    color: #ffffff;
+    font-size: 20px;
+    text-decoration: none;
+    display: inline-block;
+    text-transform: capitalize;
+}
+
+
+.footer-address li a:hover{
+    color: #dbc761;
+}
+
+.boder-right {
+    border-right: 2px solid #d6b23a;
+    margin-right: 10px;
+}
+
+.icon{
+    background-color: #0A0702;
+}
